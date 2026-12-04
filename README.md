@@ -85,10 +85,7 @@ The console prints real validation metrics. `history.csv` is updated every episo
 An existing run directory is never overwritten. Checkpoints support inference;
 they are **not** exact training-resume snapshots (optimizer/replay/RNG state is not saved).
 
-## What to present
 
-Read [the beginner's walkthrough and presentation script](docs/SHOWCASE.md), then
-[the measured results](docs/RESULTS.md). The most useful deliverables are:
 
 | File | Purpose |
 | --- | --- |
